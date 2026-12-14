@@ -190,6 +190,8 @@ Workloads, services and devices are principals too. They need identities to auth
 
 - [NanoMDM](https://github.com/micromdm/nanomdm) - 🆓 Minimalist Apple MDM server and library to enroll and manage the identity of Apple devices, inspired by MicroMDM.
 
+- [Agent Permission Linter (apl)](https://github.com/Shrebibelagur/agent-permission-linter) - 🆓 Open-source CLI that audits Microsoft Entra service principals and agent-related apps for over-scoped grants, long-lived secrets, missing owners, and admin-consented tenant-wide write permissions. Read-only via Microsoft Graph. Also reads MCP client configs (Claude Desktop, Claude Code, VS Code, Cursor, Windsurf). SARIF for CI, Sigstore-signed releases.
+
 ## Authentication
 
 Protocols and technologies to verify that you are who you pretend to be.
